@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Mama's Cuisine — Premium</title>
+<meta name="description" content="Mama's Cuisine — premium dining. Fish & Chips, Hotdogs, Kebab and more. Reserve a table online." />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body class="light">
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#">Mama's Cuisine</a>
+    <nav class="main-nav" id="mainNav">
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#specials">Specials</a>
+      <a href="#reservation">Reserve</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button id="themeToggle" class="theme-btn" aria-label="Toggle theme">🌙</button>
+      <button id="hamburger" class="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<section id="home" class="hero">
+  <div class="hero-slideshow">
+    <img src="images/fish-chips.svg" class="slide" alt="Fish & Chips">
+    <img src="images/hotdog.svg" class="slide" alt="Hotdog">
+    <img src="images/kebab.svg" class="slide" alt="Kebab">
+  </div>
+  <div class="hero-copy">
+    <h1>Mama's Cuisine</h1>
+    <p>Comfort food, modern touch — reserve your table today.</p>
+    <div class="cta">
+      <a href="#menu" class="btn">Our Menu</a>
+      <a href="#reservation" class="btn ghost">Reserve</a>
+    </div>
+  </div>
+</section>
+
+<section id="specials" class="section specials">
+  <div class="container">
+    <h2>Today's Specials</h2>
+    <div class="special-grid">
+      <article class="special">
+        <img src="images/fish-chips.svg" alt="Fish & Chips">
+        <div class="special-body">
+          <h3>Fish & Chips</h3>
+          <p>Classic crisp fish with golden chips — served with tartar and lemon.</p>
+          <span class="price">GHS 45</span>
+        </div>
+      </article>
+      <article class="special">
+        <img src="images/hotdog.svg" alt="Hotdog">
+        <div class="special-body">
+          <h3>Mama's Hotdog</h3>
+          <p>Smoky sausage, caramelized onions, and special sauce.</p>
+          <span class="price">GHS 20</span>
+        </div>
+      </article>
+      <article class="special">
+        <img src="images/kebab.svg" alt="Kebab">
+        <div class="special-body">
+          <h3>Chef's Kebab</h3>
+          <p>Skewered and grilled to perfection with house spices.</p>
+          <span class="price">GHS 35</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="menu" class="section menu">
+  <div class="container">
+    <h2>Menu</h2>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <img src="images/fish-chips.svg" alt="Fish & Chips">
+        <h3>Fish & Chips</h3>
+        <p class="muted">Crispy battered fish, chips, lemon, tartar.</p>
+        <div class="meta"><span class="price">GHS 45</span><button class="btn order">Order</button></div>
+      </div>
+      <div class="menu-card">
+        <img src="images/hotdog.svg" alt="Hotdog">
+        <h3>Mama's Hotdog</h3>
+        <p class="muted">Smoked sausage, house sauce, soft bun.</p>
+        <div class="meta"><span class="price">GHS 20</span><button class="btn order">Order</button></div>
+      </div>
+      <div class="menu-card">
+        <img src="images/kebab.svg" alt="Kebab">
+        <h3>Chef's Kebab</h3>
+        <p class="muted">Spiced meat skewers, served with salad.</p>
+        <div class="meta"><span class="price">GHS 35</span><button class="btn order">Order</button></div>
+      </div>
+      <div class="menu-card">
+        <img src="images/fish-chips.svg" alt="Sides">
+        <h3>Fries & Sides</h3>
+        <p class="muted">Seasoned fries, plantain, salads.</p>
+        <div class="meta"><span class="price">GHS 15</span><button class="btn order">Order</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="reservation" class="section reservation">
+  <div class="container">
+    <h2>Reserve a Table</h2>
+    <form id="reservationForm" class="form-grid">
+      <input name="name" type="text" placeholder="Your name" required>
+      <input name="email" type="email" placeholder="Email" required>
+      <input name="phone" type="tel" placeholder="Phone" required>
+      <input name="date" type="date" required>
+      <input name="time" type="time" required>
+      <select name="guests" required>
+        <option value="">Guests</option>
+        <option>1</option><option>2</option><option>3</option><option>4</option><option>5+</option>
+      </select>
+      <textarea name="notes" placeholder="Special requests"></textarea>
+      <button class="btn primary" type="submit">Reserve Now</button>
+    </form>
+  </div>
+</section>
+
+<section id="testimonials" class="section testimonials">
+  <div class="container">
+    <h2>Reviews</h2>
+    <div class="test-grid">
+      <blockquote class="testimonial">“Best fish & chips in Accra — authentic and delicious.”<cite>- Ama B</cite></blockquote>
+      <blockquote class="testimonial">“Great vibe and fast reservations. Highly recommend.”<cite>- Kojo M</cite></blockquote>
+      <blockquote class="testimonial">“The kebab was juicy and full of flavor.”<cite>- Sarah K</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="hours" class="section hours">
+  <div class="container">
+    <h2>Opening Hours</h2>
+    <ul class="hours-list">
+      <li>Mon - Fri: 11:00 - 22:00</li>
+      <li>Sat: 12:00 - 23:00</li>
+      <li>Sun: 13:00 - 21:00</li>
+    </ul>
+  </div>
+</section>
+
+<section id="contact" class="section contact">
+  <div class="container">
+    <h2>Contact</h2>
+    <p>📍 Spintex Road, Accra • 📞 0593473334</p>
+    <form id="contactForm" class="form-grid">
+      <input name="name" type="text" placeholder="Your name" required>
+      <input name="email" type="email" placeholder="Your email" required>
+      <textarea name="message" placeholder="Message" required></textarea>
+      <button class="btn primary" type="submit">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<section id="map" class="section map">
+  <div class="container">
+    <h2>Find Us</h2>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3970.892109429765!2d-0.12481968473054693!3d5.603716334818646!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNsKwMzYnMTMuNCJOIDDCsDA3JzI1LjIiVw!5e0!3m2!1sen!2sgh!4v1615892076535" width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>© 2025 Mama's Cuisine • Designed with ❤️ in Ghana</p>
+    <div class="socials"><a href="#" aria-label="Instagram">IG</a> <a href="#" aria-label="Facebook">FB</a></div>
+  </div>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/233593473334" target="_blank" aria-label="WhatsApp">💬</a>
+<a class="callbtn" href="tel:+2330593473334" aria-label="Call">📞</a>
+
+<div id="specialOffer" class="special-offer" role="dialog" aria-hidden="true">
+  <div class="offer-inner">
+    <button id="closeOffer" class="close-offer" aria-label="Close">✕</button>
+    <h3>Today's Offer</h3>
+    <p>Free drink with every Kebab — today only! 🎉</p>
+    <button id="claimOffer" class="btn">Claim Offer</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
